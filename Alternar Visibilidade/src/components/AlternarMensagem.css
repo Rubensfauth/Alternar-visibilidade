@@ -1,0 +1,134 @@
+/* Container principal */
+#alternar-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+}
+
+/* Card principal */
+.alternar-card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  padding: 3rem;
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.alternar-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Título */
+.titulo-alternar {
+  color: #2d3436;
+  font-weight: 300;
+  margin-bottom: 2rem;
+  font-size: 2.2rem;
+}
+
+/* Mensagem que aparece/desaparece */
+#mensagem-paragrafo {
+  background: linear-gradient(135deg, #00b894, #00cec9);
+  color: white;
+  padding: 1.5rem;
+  border-radius: 15px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 20px rgba(0, 184, 148, 0.3);
+  animation: aparecer 0.5s ease-in-out;
+}
+
+/* Animação para quando a mensagem aparece */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Botão principal */
+.btn-alternar {
+  background: linear-gradient(135deg, #fd79a8, #fdcb6e);
+  color: white;
+  border: none;
+  padding: 1rem 3rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(253, 121, 168, 0.3);
+  margin-bottom: 1.5rem;
+}
+
+.btn-alternar:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(253, 121, 168, 0.4);
+}
+
+.btn-alternar:active {
+  transform: translateY(-1px);
+}
+
+/* Indicador de estado */
+.estado-info {
+  color: #636e72;
+  font-size: 0.9rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border-left: 4px solid #74b9ff;
+}
+
+.estado-valor {
+  font-weight: bold;
+  color: #2d3436;
+}
+
+/* Responsividade */
+@media (max-width: 576px) {
+  .alternar-card {
+    padding: 2rem;
+    margin: 10px;
+  }
+
+  .titulo-alternar {
+    font-size: 1.8rem;
+  }
+
+  #mensagem-paragrafo {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+
+  .btn-alternar {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+  }
+}
+
+/* Estilo quando a mensagem está oculta (espaço reservado) */
+.mensagem-espaco {
+  height: 80px;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #b2bec3;
+  font-style: italic;
+}
